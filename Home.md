@@ -1,6 +1,6 @@
 Welcome to the Bitcoin Wiki of BTChap.
 
-Will try to condense some info/sources here, that helped me understanding bitcoin. 
+I will try to condense some info/sources here, that helped me understanding this crazy new internet money that is going to shake the world in its foundations and that´s called Bitcoin. 
 
 First, there are a ton of scammers out there, so you must be really careful, who to follow and who to ignore. 
 During my time in this space I learned a lot and here are the two lists that should block most of the noise out there already. Remember, always DYOR!
