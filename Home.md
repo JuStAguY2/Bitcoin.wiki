@@ -1,24 +1,47 @@
 Welcome to the Bitcoin Wiki of BTChap.
 
-I will try to condense some info/sources here, that helped me understanding this crazy new internet money that is going to shake the world in its foundations and that´s called Bitcoin. 
+I will try to condense some info/sources here, that helped me understanding this crazy magic internet money which is going to shake the world in its foundations and that´s called Bitcoin. 
 
-First, there are a ton of scammers out there, so you must be really careful, who to follow and who to ignore. 
-During my time in this space I learned a lot and here are the two lists that should block most of the noise out there already. Remember, always DYOR!
-
-A Prime source for Bitcoin information is Twitter, however, you should be utterly careful, since the space is full of scammers. During my time in the space I handpicked a few accounts that could be worth following, I listed them here:
+A prime source for Bitcoin information is Twitter, however you should be utterly careful, since the space is full of scammers. Remember, always DYOR! During my time in the space I handpicked a few accounts that could be worth following, I listed them here:
 * https://github.com/JuStAguY2/Twitter-Blocklist/wiki/The-ultimate-%23FF-List
 
-Of course, as I already said the space is full of scammers, thus people you might want to avoid can be found here:
+As I already said the space is full of scammers, thus people I found worth blocking can be found in this list:
 * https://github.com/JuStAguY2/Twitter-Blocklist/wiki/A-twitter-Blocklist-for-Toxic-BTC-Hodlers-and--Maximalists
+
 Most of them engaged in #shitcoinery, however people change from time to time so those lists are not definitive and might change as well.
 
-Congrats - now your Twitter Account is all set up, you will avoid the most obvious pitfalls and will not fall for scammers (at least not the ones I encountered already). Now you might want to educate yourself. The easiest way to do so are podcasts. I recommend the following ones:
+Congrats - now your Twitter account is all set up, you will avoid the most obvious pitfalls and will have a way better signal to noise ratio that I had back in the days... 
+
+It is paramount to educate yourself to understand Bitcoins implications on society and individuals. The easiest way to do so are podcasts. I collected a few quality ones in this list: 
 * https://github.com/JuStAguY2/Twitter-Blocklist/wiki/Podcasts-I-can-recommend
 
-If you would like to dig deeper I recommend you this articles/webpages:
+If you would like to dig deeper I recommend you this pages/articles:
 * https://medium.com/@vijayboyapati/the-bullish-case-for-bitcoin-6ecc8bdecc1
+* https://bitcoin-only.com/ 
 
-Will keep adding info here - this are just the first steps. 
-Don´t worry if you don´t understand Bitcoin immediately. That is perfectly normal as this topic is quite complex and needs a lot of dedication. 
+And of course there are Books definitely worth reading/listening to:
+* The Bitcoin Standard – Saifedean Ammous
+This book will help you understand, why capital always gravitates towards the hardest money. This is important to understand bitcoins value proposition.
 
-This database will grow slowly but I hope I made understanding Bitcoin for you a bit more easy. Feel free to engage with me in Twitter, my handle is @btchap.
+And then there is one last thing, a Video of Giacomo Zucco, which dismantles all the shitcoins out there. I highly recommend you to watch it: 
+https://www.youtube.com/watch?v=NRH_HepKUZA
+
+
+
+Remember, it is paramount to keep your Bitcoins/Satoshis safe. The current gold standard is the ColdCard Wallet, which is open source: @COLDCARDwallet 
+It can be ordered here:
+https://coldcardwallet.com/
+
+Alternatives with different drawbacks are ledger and trezor:
+* trezor.io
+* https://www.ledger.com/
+They are better than nothing but not as good as the CC MHO.
+
+Avoid leaving your bitcoin at exchanges at any cost. Not your Keys not your coins!
+
+So that´s it for now, I will keep adding info here - this are just the first steps. 
+Don´t worry if you don´t understand Bitcoin immediately. That is perfectly normal as this topic is quite complex and needs a lot of dedication. The rewards however can be tremendous.  I hope I could cover the most critical points here as short as possible. 
+
+This Wiki will grow slowly and I hope I will make understanding Bitcoin for you a bit more easy as I add more information.
+
+Feel free to engage with me in Twitter if you have questions/remarks, my handle is @BTChap.
