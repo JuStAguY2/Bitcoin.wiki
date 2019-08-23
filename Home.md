@@ -23,9 +23,14 @@ As you stack more sats you would also like to do a deep dive into privacy of tra
 * https://www.coincache.net/2019/01/02/bitcoin-anonymity-guide-2019-how-to-use-btc-like-a-straight-up-g/?v=3a52f3c22ed6
 
 And of course there are Books definitely worth reading/listening to:
-* The Bitcoin Standard – Saifedean Ammous
+* The Bitcoin Standard – Saifedean Ammous - Read this. Seriously. 
 * Adam Fergusson's "When Money Dies"
-* The Starfish and the Spider: The Unstoppable Power of Leaderless Organizations - Ori Brafman
+* The Starfish and the Spider: The Unstoppable Power of Leaderless Organizations - Ori Brafman - Explains why at the end of the day bitcoin will survive any attack by centralized organizations.
+* The Theory of Money and Credit - Ludwig von Mises (get it for free here: https://mises.org/library/theory-money-and-credit - can be hard to digest for a non econ person)
+* Street Smarts: Adventures on the Road and in the Markets - Jim Rogers (not really bitcoin focused but teaches a lot about markets)
+And the bible about mastering your time preference:
+* The Snowball: Warren Buffett and the Business of Life
+This book truely changed my life and was pretty much my first stepping stone into the world of investment and financial freedom. Warren Buffett does not believe in Bitcoin but that does not change the fact that his advices regarding managing your time preference are priceless. Stack every Sat. Be humble. Don´t blow your money on bullshit.
 
 This book will help you understand, why capital always gravitates towards the hardest money. This is important to understand bitcoins value proposition.
 
