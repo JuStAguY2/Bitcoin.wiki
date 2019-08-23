@@ -10,3 +10,4 @@ Some Podcasts you might want to have a look at if you want to understand Bitcoin
     Off the Chain by Anthony Pompliano @APompliano
 
 Will add (and possibly remove) some we move along
+Home: https://github.com/JuStAguY2/Bitcoin/wiki
