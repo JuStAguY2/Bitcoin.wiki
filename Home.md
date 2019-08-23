@@ -19,6 +19,9 @@ If you would like to dig deeper I recommend you this pages/articles:
 * https://medium.com/@vijayboyapati/the-bullish-case-for-bitcoin-6ecc8bdecc1
 * https://bitcoin-only.com/ 
 
+As you stack more sats you would also like to do a deep dive into privacy of transactions:
+* https://www.coincache.net/2019/01/02/bitcoin-anonymity-guide-2019-how-to-use-btc-like-a-straight-up-g/?v=3a52f3c22ed6
+
 And of course there are Books definitely worth reading/listening to:
 * The Bitcoin Standard – Saifedean Ammous
 This book will help you understand, why capital always gravitates towards the hardest money. This is important to understand bitcoins value proposition.
