@@ -6,7 +6,7 @@ A prime source for Bitcoin information is Twitter, however you should be utterly
 * https://github.com/JuStAguY2/Twitter-Blocklist/wiki/The-ultimate-%23FF-List
 
 As I already said the space is full of scammers, thus people I found worth blocking can be found in this list:
-* https://github.com/JuStAguY2/Twitter-Blocklist/wiki/A-twitter-Blocklist-for-Toxic-BTC-Hodlers-and--Maximalists
+* https://github.com/JuStAguY2/Bitcoin/wiki/A-twitter-Blocklist-for-Toxic-BTC-Hodlers-and--Maximalists
 
 Most of them engaged in #shitcoinery, however people change from time to time so those lists are not definitive and might change as well.
 
