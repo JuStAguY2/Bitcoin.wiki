@@ -85,3 +85,4 @@ My definitive Bitcoin #FF-List:
     @iamjosephyoung
 
 Those guys will significantly increase your signal to noise ratio in twitter.
+Home: https://github.com/JuStAguY2/Bitcoin/wiki
