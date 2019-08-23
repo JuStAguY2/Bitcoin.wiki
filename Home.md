@@ -26,7 +26,8 @@ This book will help you understand, why capital always gravitates towards the ha
 And then there is one last thing, a Video of Giacomo Zucco, which dismantles all the shitcoins out there. I highly recommend you to watch it: 
 https://www.youtube.com/watch?v=NRH_HepKUZA
 
-
+And of course there are some notorious telegram groups worth joining:
+https://t.me/s/BitcoinStories
 
 Remember, it is paramount to keep your Bitcoins/Satoshis safe. The current gold standard is the ColdCard Wallet, which is open source: @COLDCARDwallet 
 It can be ordered here:
@@ -46,3 +47,5 @@ This Wiki will grow slowly and I hope I will make understanding Bitcoin for you 
 
 Feel free to engage with me in Twitter if you have questions/remarks, my handle is @BTChap.
 https://twitter.com/BTChap
+
+Disclaimer: I can not monitor the content of the linked pages/profiles twenty four seven, meaning if you see any shady scams/shitcoinery going on in any source I quoted please drop me a message so that I can react. Thank you.
