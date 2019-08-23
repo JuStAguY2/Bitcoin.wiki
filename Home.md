@@ -24,6 +24,8 @@ As you stack more sats you would also like to do a deep dive into privacy of tra
 
 And of course there are Books definitely worth reading/listening to:
 * The Bitcoin Standard – Saifedean Ammous
+* Adam Fergusson's "When Money Dies"
+
 This book will help you understand, why capital always gravitates towards the hardest money. This is important to understand bitcoins value proposition.
 
 And then there is one last thing, a Video of Giacomo Zucco, which dismantles all the shitcoins out there. I highly recommend you to watch it: 
