@@ -3,7 +3,7 @@ Welcome to the Bitcoin Wiki of BTChap.
 I will try to condense some info/sources here, that helped me understanding this crazy magic internet money which is going to shake the world in its foundations and that´s called Bitcoin. 
 
 A prime source for Bitcoin information is Twitter, however you should be utterly careful, since the space is full of scammers. Remember, always DYOR! During my time in the space I handpicked a few accounts that could be worth following, I listed them here:
-* https://github.com/JuStAguY2/Twitter-Blocklist/wiki/The-ultimate-%23FF-List
+* https://github.com/JuStAguY2/Bitcoin/wiki/A-twitter-%23FF-list-for-Toxic-BTC-Hodlers-and--Maximalists
 
 As I already said the space is full of scammers, thus people I found worth blocking can be found in this list:
 * https://github.com/JuStAguY2/Bitcoin/wiki/A-twitter-Blocklist-for-Toxic-BTC-Hodlers-and--Maximalists
