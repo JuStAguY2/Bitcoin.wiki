@@ -86,3 +86,5 @@ Will keep adding.
     @OnWindowly
     @CryptoM173
 
+Blocking those guys will significantly increase your signal to noise ratio in twitter. 
+Home: https://github.com/JuStAguY2/Bitcoin/wiki
