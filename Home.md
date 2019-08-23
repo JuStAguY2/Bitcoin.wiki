@@ -45,3 +45,4 @@ Don´t worry if you don´t understand Bitcoin immediately. That is perfectly nor
 This Wiki will grow slowly and I hope I will make understanding Bitcoin for you a bit more easy as I add more information.
 
 Feel free to engage with me in Twitter if you have questions/remarks, my handle is @BTChap.
+https://twitter.com/BTChap
