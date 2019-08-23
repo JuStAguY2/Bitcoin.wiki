@@ -25,6 +25,7 @@ As you stack more sats you would also like to do a deep dive into privacy of tra
 And of course there are Books definitely worth reading/listening to:
 * The Bitcoin Standard – Saifedean Ammous
 * Adam Fergusson's "When Money Dies"
+* The Starfish and the Spider: The Unstoppable Power of Leaderless Organizations - Ori Brafman
 
 This book will help you understand, why capital always gravitates towards the hardest money. This is important to understand bitcoins value proposition.
 
