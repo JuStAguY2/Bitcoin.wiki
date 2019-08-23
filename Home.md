@@ -31,8 +31,9 @@ And of course there are Books definitely worth reading/listening to:
 And the bible about mastering your time preference:
 * The Snowball: Warren Buffett and the Business of Life
 This book truely changed my life and was pretty much my first stepping stone into the world of investment and financial freedom. Warren Buffett does not believe in Bitcoin but that does not change the fact that his advices regarding managing your time preference are priceless. Stack every Sat. Be humble. Don´t blow your money on bullshit.
+* The Creature from Jekyll Island: A Second Look at the Federal Reserve by G. Edward Griffin - probably a bit far fetched with a true core and definetly VERY entertaining. Also helps you understanding FIATs a bit better. 
 
-This book will help you understand, why capital always gravitates towards the hardest money. This is important to understand bitcoins value proposition.
+This books will help you understand, why capital always gravitates towards the hardest money. This is important to understand bitcoins value proposition.
 
 And then there is one last thing, a Video of Giacomo Zucco, which dismantles all the shitcoins out there. I highly recommend you to watch it: 
 https://www.youtube.com/watch?v=NRH_HepKUZA
