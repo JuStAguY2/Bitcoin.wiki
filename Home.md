@@ -13,7 +13,7 @@ Most of them engaged in #shitcoinery, however people change from time to time so
 Congrats - now your Twitter account is all set up, you will avoid the most obvious pitfalls and will have a way better signal to noise ratio that I had back in the days... 
 
 It is paramount to educate yourself to understand Bitcoins implications on society and individuals. The easiest way to do so are podcasts. I collected a few quality ones in this list: 
-* https://github.com/JuStAguY2/Twitter-Blocklist/wiki/Podcasts-I-can-recommend
+* https://github.com/JuStAguY2/Bitcoin/wiki/Quality-Bitcoin-Podcasts
 
 If you would like to dig deeper I recommend you this pages/articles:
 * https://medium.com/@vijayboyapati/the-bullish-case-for-bitcoin-6ecc8bdecc1
