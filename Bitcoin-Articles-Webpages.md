@@ -1,1 +1,1 @@
-Blank
+https://medium.com/bull-bitcoin/the-rise-of-the-sovereign-individual-2201eee82f00
