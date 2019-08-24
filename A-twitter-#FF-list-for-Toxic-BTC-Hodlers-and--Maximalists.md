@@ -1,6 +1,7 @@
 My definitive Bitcoin #FF-List:
 
  @_cryptonomicon
+ @100trillionUSD 
  @1971Bubble
  @2357_is_prime
  @achainofblocks
