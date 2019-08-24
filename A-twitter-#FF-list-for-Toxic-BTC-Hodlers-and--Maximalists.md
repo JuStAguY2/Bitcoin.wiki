@@ -62,7 +62,6 @@ My definitive Bitcoin #FF-List:
     @Saint_BITCOIN
     @SamouraiWallet
     @satoshimacro
-    @Snowden
     @taras1185
     @TheBlueMatt
     @TuurDemeester
