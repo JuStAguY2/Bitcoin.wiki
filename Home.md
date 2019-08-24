@@ -15,9 +15,8 @@ Congrats - now your Twitter account is all set up, you will avoid the most obvio
 It is paramount to educate yourself to understand Bitcoins implications on society and individuals. The easiest way to do so are podcasts. I collected a few quality ones in this list: 
 * https://github.com/JuStAguY2/Bitcoin/wiki/Quality-Bitcoin-Podcasts
 
-If you would like to dig deeper I recommend you this pages/articles:
-* https://medium.com/@vijayboyapati/the-bullish-case-for-bitcoin-6ecc8bdecc1
-* https://bitcoin-only.com/ 
+If you would like to dig deeper I recommend you the pages/articles I collected here:
+https://github.com/JuStAguY2/Bitcoin/wiki/Hand-picked-Bitcoin-Articles-and-Webpages
 
 As you stack more sats you would also like to do a deep dive into privacy of transactions:
 * https://www.coincache.net/2019/01/02/bitcoin-anonymity-guide-2019-how-to-use-btc-like-a-straight-up-g/?v=3a52f3c22ed6
