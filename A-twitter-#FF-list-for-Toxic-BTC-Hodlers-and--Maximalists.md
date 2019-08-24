@@ -75,10 +75,8 @@ My definitive Bitcoin #FF-List:
     @IamNomad
     @lopp
     @CasaHODL
-    @TheCryptoAngell
     @dakami
     @pwuille
-    @jgarzik
     @TuurDemeester
     @adam3us
     @peterktodd
