@@ -34,6 +34,7 @@ My definitive Bitcoin #FF-List:
  @fartface2000
  @hilobrain
  @HodlSatoshi
+ @hodlonaut
  @HomelessOnMoon
  @iamarnasj
  @iamjosephyoung
