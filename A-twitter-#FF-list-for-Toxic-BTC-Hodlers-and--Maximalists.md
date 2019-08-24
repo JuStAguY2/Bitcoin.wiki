@@ -1,354 +1,354 @@
 My definitive Bitcoin #FF-List:
 
-_AI_chick
-_Alex_Moura
-_CaptainReason_
-_chjj
-_ConnerBrown_
-_cryptonomicon
-_davidpoole
-_drgo
-_jonasschnelli_
-_JustinMoon_
-0xVaccaro
-100trillionUSD
-1971Bubble
-2357_is_prime
-402PaymentReq
-6102bitcoin
-achainofblocks
-achow101
-adam3us
-AdamStudenik
-afilini
-AheadLooms
-AlenaSatoshi
-alexbosworth
-alexzenphyr
-alistairmilne
-alpacasw
-alphaazeta
-AlyssaHertig
-americanhodl4
-amrith_patel
-AnitaPosch
-AnselLindner
-APOSTOL11778943
-archillect
-ArminVanBitcoin
-arturhodl
-balajis
-Battleangle
-bccponzi
-bcrypt
-Beautyon_
-billsmith4lyfe
-bisq_network
-Bit_Sat
-bitcalzo
-bitcoin_fiend
-bitcoin_matters
-Bitcoin_Sam
-BitcoinBrains
-BitcoinerOrShit
-BitcoinErrorLog
-BitcoinHal
-BitcoiniAbu
-bitcoinoutlet_
-BitcoinTina
-bitconner
-bitrefill
-bitstein
-black_swan_man
-Blockstream
-BottomshelfBTC
-bradmillscan
-brian_trollz
-BrianLockhart
-BtBust
-btc_holder
-btcArtGallery
-btcCITADEL
-btccrunch
-btcgerman
-BTCMachineElf
-btcmrkts
-BTCSchellingPt
-btcven
-BullBitcoin_
-C_ruhf
-CaitlinLong_
-CandleHater
-CasaHODL
-chaosupdates
-ChartsBtc
-chris_belcher_
-CitizenBitcoin
-CivEkonom
-ClickedRandomly
-CobraBitcoin
-Codiox
-CoinCornerDanny
-Coinicarus
-COLDCARDwallet
-CopoStoper
-count_satoshi
-Crypto__Hodl
-cryptoamirul10
-CryptoBabel
-CryptoBrekkie
-CryptoChopko
-cryptocoinage
-CryptoContagion
-CryptoEthan
-cryptogethernow
-CryptoMulde
-CryptoPoland
-CryptoRothbard
-CryptoScamHub
-CryptoSpaceWeb
-dakami
-DalaiLama
-dammkewl
-danheld
-davidweisss
-DelRayMan
-dergigi
-devilninja777
-DJ_Erock23
-djexns
-dlawnroac
-DrBitcoinMD
-duck1123
-duganist
-DumbestTweetHub
-dweebertology
-Emperor_YZ
-empty_banks
-eric_lombrozo
-fairness2all
-fartface2000
-FedericoTenga
-FedKassad
-FKrauss
-francispouliot_
-fredwilson
-giacomozucco
-girevik_
-globaldatamaker
-GoldTelegraph_
-gradythe4th
-halfin
-hashamadeus
-HillebrandMax
-hilobrain
-hoccgoomusic
-hodlerext
-hodlhodl
-hodlonaut
-hodloncomrades
-HodlSatoshi
-hodlwave
-HomelessOnMoon
-iamarnasj
-iamjosephyoung
-IamNomad
-illidanek
-IwanRabbinstein
-J9Roem
-JackMallers
-jasonus_habilis
-jchervinsky
-jeffdeist
-jeremyrwelch
-jimmysong
-jochemin
-joeloregalatto
-johnkvallis
-jordanbpeterson
-JorgeSteffen
-Josh_Rager
-JS26311476
-JustinSiegel1
-Juuso_I
-kanzure
-Karate727
-karozagorus
-kauki
-KingHerbbb
-kixunil
-KLoaec
-kokotheape
-koqoo
-KorLibertarian
-LarryBitcoin
-Ledger
-LibertyBlitz
-lightning
-LightningJoule
-lighttube3
-LinaSeiche
-ln_zap
-lontivero
-lopp
-LowBtc
-lrvick
-lucas_lclc
-LukeDashjr
-LynxCollection
-malandrox7
-ManBytesCamera
-Mario_Gibney
-marketvoyeur
-Marsmensch
-martindale
-MartyBent
-matt_odell
-MattKvenild
-maxkeiser
-maxschrems
-mbgverhoeven
-MediumSqueeze
-meekers999
-melikmanukyan
-Meritorious0G
-mflaxman
-midmagic
-mikey_the_twit
-mir_btc
-mises
-misir_mahmudov
-Moon__Rekt
-MrHodl
-mtmalinen
-mubix
-MuchBitcoin
-murr
-MustStopMurad
-MyLegacyKit
-n1ckler
-NakamotoInst
-naval
-netzpolitik
-nic__carter
-NicolasDorier
-nikcantmine
-nikuhodai
-nodl_it
-nominal_broom
-nopara73
-nvk
-nwoodfine
-ObiWanKenoBit
-observedcosmos
-oceans4all
-OddStats
-OPENDIME
-opentimestamps
-OptimistLib
-p_miller_
-parabolictrav
-parallelind
-pavolrusnak
-permahodler
-peterktodd
-PeterLBrandt
-PetoVeritas
-pierre_rochard
-pmullr
-PositiveCrypto
-prendergast_dan
-ProofOfSteve
-proofofwisdom
-PsychedelicBart
-Puri_sm
-pwuille
-QStick2
-QuirijnZ
-r0ckstardev
-Rainmaker1973
-RaoulGMI
-RBReich
-rBryer23
-real_vijay
-Reckless_Review
-RelevantPeter
-remindmetweets
-renepickhardt
-republica
-Rhythmtrader
-rlthoma
-roasbeef
-romanitup
-roryhighside
-saifedean
-Saint_BITCOIN
-saleemrash1d
-SamouraiWallet
-satoshimacro
-SatsNakahodl
-scambust
-Seccour_FR
-SensibleSpec
-shaine_kennedy
-shane_duplooy
-Silver_Watchdog
-simoncmccabe
-Snowden
-Snyke
-SomsenRuben
-spectatorindex
-StackinSats
-Stadicus3000
-starkness
-StepanSnigirev
-stephanlivera
-sthenc
-Stocktrader
-StopAndDecrypt
-Super_Crypto
-TanukiBTC
-taras1185
-The1Brand7
-thebitcoinrabbi
-TheBitcoinUni
-TheBlueMatt
-TheBubbleBubble
-thechaz
-theog__
-TheVladCostea
-thotkamel
-TiKawamoto
-timevalueofbtc
-TotalBuzzKit
-TraceMayer
-TrojanHash
-TuurDemeester
-TwoSatoshis
-udiWertheimer
-utopia0x
-valkenburgh
-verretor
-vindaRd
-Vitus_Ze
-Vivek4real_
-WallSt_Dropout
-wasabiwallet
-waxwing__
-WhalePanda
-WhiteRabbitBTC
-wirtzbill
-wiz
-woakasan
-WorldAndScience
-WorldCryptoNet
-x0rz
-Xentagz
-yakdivine
-youminimalism
-zackvoell
-ziggamon
-zndtoshi
+* _AI_chick
+* _Alex_Moura
+* _CaptainReason_
+* _chjj
+* _ConnerBrown_
+* _cryptonomicon
+* _davidpoole
+* _drgo
+* _jonasschnelli_
+* _JustinMoon_
+* 0xVaccaro
+* 100trillionUSD
+* 1971Bubble
+* 2357_is_prime
+* 402PaymentReq
+* 6102bitcoin
+* achainofblocks
+* achow101
+* adam3us
+* AdamStudenik
+* afilini
+* AheadLooms
+* AlenaSatoshi
+* alexbosworth
+* alexzenphyr
+* alistairmilne
+* alpacasw
+* alphaazeta
+* AlyssaHertig
+* americanhodl4
+* amrith_patel
+* AnitaPosch
+* AnselLindner
+* APOSTOL11778943
+* archillect
+* ArminVanBitcoin
+* arturhodl
+* balajis
+* Battleangle
+* bccponzi
+* bcrypt
+* Beautyon_
+* billsmith4lyfe
+* bisq_network
+* Bit_Sat
+* bitcalzo
+* bitcoin_fiend
+* bitcoin_matters
+* Bitcoin_Sam
+* BitcoinBrains
+* BitcoinerOrShit
+* BitcoinErrorLog
+* BitcoinHal
+* BitcoiniAbu
+* bitcoinoutlet_
+* BitcoinTina
+* bitconner
+* bitrefill
+* bitstein
+* black_swan_man
+* Blockstream
+* BottomshelfBTC
+* bradmillscan
+* brian_trollz
+* BrianLockhart
+* BtBust
+* btc_holder
+* btcArtGallery
+* btcCITADEL
+* btccrunch
+* btcgerman
+* BTCMachineElf
+* btcmrkts
+* BTCSchellingPt
+* btcven
+* BullBitcoin_
+* C_ruhf
+* CaitlinLong_
+* CandleHater
+* CasaHODL
+* chaosupdates
+* ChartsBtc
+* chris_belcher_
+* CitizenBitcoin
+* CivEkonom
+* ClickedRandomly
+* CobraBitcoin
+* Codiox
+* CoinCornerDanny
+* Coinicarus
+* COLDCARDwallet
+* CopoStoper
+* count_satoshi
+* Crypto__Hodl
+* cryptoamirul10
+* CryptoBabel
+* CryptoBrekkie
+* CryptoChopko
+* cryptocoinage
+* CryptoContagion
+* CryptoEthan
+* cryptogethernow
+* CryptoMulde
+* CryptoPoland
+* CryptoRothbard
+* CryptoScamHub
+* CryptoSpaceWeb
+* dakami
+* DalaiLama
+* dammkewl
+* danheld
+* davidweisss
+* DelRayMan
+* dergigi
+* devilninja777
+* DJ_Erock23
+* djexns
+* dlawnroac
+* DrBitcoinMD
+* duck1123
+* duganist
+* DumbestTweetHub
+* dweebertology
+* Emperor_YZ
+* empty_banks
+* eric_lombrozo
+* fairness2all
+* fartface2000
+* FedericoTenga
+* FedKassad
+* FKrauss
+* francispouliot_
+* fredwilson
+* giacomozucco
+* girevik_
+* globaldatamaker
+* GoldTelegraph_
+* gradythe4th
+* halfin
+* hashamadeus
+* HillebrandMax
+* hilobrain
+* hoccgoomusic
+* hodlerext
+* hodlhodl
+* hodlonaut
+* hodloncomrades
+* HodlSatoshi
+* hodlwave
+* HomelessOnMoon
+* iamarnasj
+* iamjosephyoung
+* IamNomad
+* illidanek
+* IwanRabbinstein
+* J9Roem
+* JackMallers
+* jasonus_habilis
+* jchervinsky
+* jeffdeist
+* jeremyrwelch
+* jimmysong
+* jochemin
+* joeloregalatto
+* johnkvallis
+* jordanbpeterson
+* JorgeSteffen
+* Josh_Rager
+* JS26311476
+* JustinSiegel1
+* Juuso_I
+* kanzure
+* Karate727
+* karozagorus
+* kauki
+* KingHerbbb
+* kixunil
+* KLoaec
+* kokotheape
+* koqoo
+* KorLibertarian
+* LarryBitcoin
+* Ledger
+* LibertyBlitz
+* lightning
+* LightningJoule
+* lighttube3
+* LinaSeiche
+* ln_zap
+* lontivero
+* lopp
+* LowBtc
+* lrvick
+* lucas_lclc
+* LukeDashjr
+* LynxCollection
+* malandrox7
+* ManBytesCamera
+* Mario_Gibney
+* marketvoyeur
+* Marsmensch
+* martindale
+* MartyBent
+* matt_odell
+* MattKvenild
+* maxkeiser
+* maxschrems
+* mbgverhoeven
+* MediumSqueeze
+* meekers999
+* melikmanukyan
+* Meritorious0G
+* mflaxman
+* midmagic
+* mikey_the_twit
+* mir_btc
+* mises
+* misir_mahmudov
+* Moon__Rekt
+* MrHodl
+* mtmalinen
+* mubix
+* MuchBitcoin
+* murr
+* MustStopMurad
+* MyLegacyKit
+* n1ckler
+* NakamotoInst
+* naval
+* netzpolitik
+* nic__carter
+* NicolasDorier
+* nikcantmine
+* nikuhodai
+* nodl_it
+* nominal_broom
+* nopara73
+* nvk
+* nwoodfine
+* ObiWanKenoBit
+* observedcosmos
+* oceans4all
+* OddStats
+* OPENDIME
+* opentimestamps
+* OptimistLib
+* p_miller_
+* parabolictrav
+* parallelind
+* pavolrusnak
+* permahodler
+* peterktodd
+* PeterLBrandt
+* PetoVeritas
+* pierre_rochard
+* pmullr
+* PositiveCrypto
+* prendergast_dan
+* ProofOfSteve
+* proofofwisdom
+* PsychedelicBart
+* Puri_sm
+* pwuille
+* QStick2
+* QuirijnZ
+* r0ckstardev
+* Rainmaker1973
+* RaoulGMI
+* RBReich
+* rBryer23
+* real_vijay
+* Reckless_Review
+* RelevantPeter
+* remindmetweets
+* renepickhardt
+* republica
+* Rhythmtrader
+* rlthoma
+* roasbeef
+* romanitup
+* roryhighside
+* saifedean
+* Saint_BITCOIN
+* saleemrash1d
+* SamouraiWallet
+* satoshimacro
+* SatsNakahodl
+* scambust
+* Seccour_FR
+* SensibleSpec
+* shaine_kennedy
+* shane_duplooy
+* Silver_Watchdog
+* simoncmccabe
+* Snowden
+* Snyke
+* SomsenRuben
+* spectatorindex
+* StackinSats
+* Stadicus3000
+* starkness
+* StepanSnigirev
+* stephanlivera
+* sthenc
+* Stocktrader
+* StopAndDecrypt
+* Super_Crypto
+* TanukiBTC
+* taras1185
+* The1Brand7
+* thebitcoinrabbi
+* TheBitcoinUni
+* TheBlueMatt
+* TheBubbleBubble
+* thechaz
+* theog__
+* TheVladCostea
+* thotkamel
+* TiKawamoto
+* timevalueofbtc
+* TotalBuzzKit
+* TraceMayer
+* TrojanHash
+* TuurDemeester
+* TwoSatoshis
+* udiWertheimer
+* utopia0x
+* valkenburgh
+* verretor
+* vindaRd
+* Vitus_Ze
+* Vivek4real_
+* WallSt_Dropout
+* wasabiwallet
+* waxwing__
+* WhalePanda
+* WhiteRabbitBTC
+* wirtzbill
+* wiz
+* woakasan
+* WorldAndScience
+* WorldCryptoNet
+* x0rz
+* Xentagz
+* yakdivine
+* youminimalism
+* zackvoell
+* ziggamon
+* zndtoshi
 
 
 
