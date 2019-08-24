@@ -60,4 +60,7 @@ This Wiki will grow slowly and I hope I will make understanding Bitcoin for you 
 Feel free to engage with me in Twitter if you have questions/remarks, my handle is @BTChap.
 https://twitter.com/BTChap
 
+You can tip me here, but mind stacking your sats first ;-)
+tippin.me/@BTChap
+
 Disclaimer: I can not monitor the content of the linked pages/profiles twenty four seven, meaning if you see any shady scams/shitcoinery going on in any source I quoted please drop me a message so I can react. Thank you.
