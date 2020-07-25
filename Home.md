@@ -2,7 +2,13 @@ Welcome to the Bitcoin Wiki of BTChap.
 
 I will try to condense some info/sources here, that helped me understanding this crazy magic internet money which is going to shake the world in its foundations and that´s called Bitcoin. 
 
-A prime source for Bitcoin information is Twitter, however you should be utterly careful, since the space is full of scammers. Remember, always DYOR! During my time in the space I handpicked a few accounts that could be worth following, I listed them here:
+If you rather listen than read I recommend my soundcloud page, where I upload my thoughts from time to time:
+https://soundcloud.com/user-715062924
+
+I also wrote an Article touching various topics regarding bitcoin, which can be found in the Bitcoin Reserve Journal:
+https://journal.bitcoinreserve.com/bitcoins-value-proposition-the-king-of-the-hill/
+
+A prime source for Bitcoin information is Twitter, however you should be very careful, since the space is full of noise and the signal to noise ratio is in general not very good. Always DYOR! During my time in the space I handpicked a few accounts that could be worth following, I listed them here:
 * https://github.com/JuStAguY2/Bitcoin/wiki/A-twitter-%23FF-list-for-Toxic-BTC-Hodlers-and--Maximalists
 
 As I already said the space is full of scammers, thus people I found worth blocking can be found in this list:
@@ -22,7 +28,11 @@ As you stack more sats you would also like to do a deep dive into privacy of tra
 * https://www.coincache.net/2019/01/02/bitcoin-anonymity-guide-2019-how-to-use-btc-like-a-straight-up-g/?v=3a52f3c22ed6
 
 And of course there are Books definitely worth reading/listening to:
+* The Little Bitcoin Book: Why Bitcoin Matters for Your Freedom, Finances, and Future Kindle Edition
+by Bitcoin Collective - this book is perfect if you are new to the topic, also makes a great gift. 
 * The Bitcoin Standard – Saifedean Ammous - Read this. Seriously. 
+* Knut Svanholm and Kalle Rosenbaum: Bitcoin: Sovereignty Through Mathematics
+* Gigi - 21 Lessons: What I've Learned from Falling Down the Bitcoin Rabbit Hole
 * Adam Fergusson's "When Money Dies"
 * The Starfish and the Spider: The Unstoppable Power of Leaderless Organizations - Ori Brafman - Explains why at the end of the day bitcoin will survive any attack by centralized organizations.
 * The Theory of Money and Credit - Ludwig von Mises (get it for free here: https://mises.org/library/theory-money-and-credit - can be hard to digest for a non econ person)
@@ -31,8 +41,6 @@ And the bible about mastering your time preference:
 * The Snowball: Warren Buffett and the Business of Life
 This book truely changed my life and was pretty much my first stepping stone into the world of investment and financial freedom. Warren Buffett does not believe in Bitcoin but that does not change the fact that his advices regarding managing your time preference are priceless. Stack every Sat. Be humble. Don´t blow your money on bullshit.
 * The Creature from Jekyll Island: A Second Look at the Federal Reserve by G. Edward Griffin - probably a bit far fetched with a true core and definetly VERY entertaining. Also helps you understanding FIATs a bit better. 
-
-This books will help you understand, why capital always gravitates towards the hardest money. This is important to understand bitcoins value proposition.
 
 And then there is one last thing, a Video of Giacomo Zucco, which dismantles all the shitcoins out there. I highly recommend you to watch it: 
 https://www.youtube.com/watch?v=NRH_HepKUZA
@@ -56,11 +64,8 @@ Don´t worry if you don´t understand Bitcoin immediately. That is perfectly nor
 
 This Wiki will grow slowly and I hope I will make understanding Bitcoin for you a bit more easy as I add more information.
 
-Feel free to engage with me in Twitter if you have questions/remarks, my handle is @BTChap.
+Feel free to engage with me in Twitter/Mastodon/ if you have questions/remarks, my handle is @BTChap.
 https://twitter.com/BTChap
-
-You can tip me here, but mind stacking your sats first ;-)
-https://tippin.me/@BTChap
-
+https://bitcoinhackers.org/@BTChap
 
 Disclaimer: I can not monitor the content of the linked pages/profiles twenty four seven, meaning if you see any shady scams/shitcoinery going on in any source I quoted please drop me a message so I can react. Thank you.
