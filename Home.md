@@ -41,7 +41,7 @@ And the bible about mastering your time preference:
 * The Snowball: Warren Buffett and the Business of Life
 This book truely changed my life and was pretty much my first stepping stone into the world of investment and financial freedom. Warren Buffett does not believe in Bitcoin but that does not change the fact that his advices regarding managing your time preference are priceless. Stack every Sat. Be humble. Don´t blow your money on bullshit.
 * The Creature from Jekyll Island: A Second Look at the Federal Reserve by G. Edward Griffin - probably a bit far fetched with a true core and definetly VERY entertaining. Also helps you understanding FIATs a bit better. 
-
+* Currency Wars: The Making of the Next Global Crisis by James Rickards - Helps you understanding what is going on behind the curtains in the FED, ECB, and IMF and why all that matters to you. Bitcoin is not discussed in the Book but if you substitute Gold with Bitcoin you should be able to get the idea...
 And then there is one last thing, a Video of Giacomo Zucco, which dismantles all the shitcoins out there. I highly recommend you to watch it: 
 https://www.youtube.com/watch?v=NRH_HepKUZA
 
