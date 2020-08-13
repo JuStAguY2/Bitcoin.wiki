@@ -8,6 +8,10 @@ Some Podcasts you might want to have a look at if you want to understand Bitcoin
     @btcmrkts by @AnselLindner
     @WhatBitcoinDid (Although Host Peter McCormack is controversial to say the least)
     Off the Chain by Anthony Pompliano @APompliano
+    @TheVivekPodcast: https://open.spotify.com/show/4dmFhbE6x4Mp0MdyooGoSl
+
+
+https://open.spotify.com/show/4dmFhbE6x4Mp0MdyooGoSl
 
 Will add (and possibly remove) some we move along
 Home: https://github.com/JuStAguY2/Bitcoin/wiki
