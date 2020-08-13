@@ -1,6 +1,6 @@
 Some hand selected premium Podcasts you might want to listen to, in order to understand Bitcoin better would be:
 
-    @stephanlivera
+*@stephanlivera
     @TFTC21 Pretty
     Bitcoin Takeover Podcast by @TheVladCostea
     @NodedPodcast
