@@ -64,7 +64,7 @@ Avoid leaving your bitcoin at exchanges at any cost. Not your Keys not your coin
 So that´s it for now, I will keep adding info here - this are just the first steps. 
 Don´t worry if you don´t understand Bitcoin immediately. That is perfectly normal as this topic is quite complex and needs a lot of dedication. The rewards however can be tremendous.  I hope I could cover the most critical points here as short as possible. 
 
-This Wiki will grow slowly and I hope I will make understanding Bitcoin for you a bit more easy as I add more information.
+This Wiki will grow slowly and I hope I will make understanding Bitcoin for you a bit more easy as I ad more information.
 
 Feel free to engage with me in Twitter/Mastodon/ if you have questions/remarks, my handle is @BTChap.
 https://twitter.com/BTChap
