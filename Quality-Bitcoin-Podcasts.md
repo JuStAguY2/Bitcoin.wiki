@@ -1,4 +1,4 @@
-Some Podcasts you might want to have a look at if you want to understand Bitcoin better would be.
+Some hand selected premium Podcasts you might want to listen to, in order to understand Bitcoin better would be:
 
     @stephanlivera
     @TFTC21 Pretty
