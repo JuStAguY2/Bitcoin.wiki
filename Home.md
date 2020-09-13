@@ -2,8 +2,8 @@ Welcome to the Bitcoin Wiki of BTChap.
 
 I will try to condense some info/sources here, that helped me understanding this crazy magic internet money which is going to shake the world in its foundations and that´s called Bitcoin. 
 
-If you rather listen than read I recommend **my soundcloud page**, where I upload my thoughts from time to time:
-https://soundcloud.com/user-715062924
+If you rather listen than read I recommend **my Podcast**, where I upload my thoughts from time to time:
+https://open.spotify.com/show/2HjXhe2V73XSaOWtLErXTh
 
 I also wrote an Article touching various topics regarding bitcoin, which can be found in the Bitcoin Reserve Journal:
 https://journal.bitcoinreserve.com/bitcoins-value-proposition-the-king-of-the-hill/
