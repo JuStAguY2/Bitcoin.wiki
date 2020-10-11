@@ -28,22 +28,7 @@ If you would like to dig deeper I recommend you the **pages/articles** I collect
 As you stack more sats you would also like to do a deep dive into privacy of transactions:
 * https://www.coincache.net/2019/01/02/bitcoin-anonymity-guide-2019-how-to-use-btc-like-a-straight-up-g/?v=3a52f3c22ed6
 
-And of course there are **Books** definitely worth reading/listening to:
-* The Little Bitcoin Book: Why Bitcoin Matters for Your Freedom, Finances, and Future Kindle Edition
-by Bitcoin Collective - this book is perfect if you are new to the topic, also makes a great gift. 
-* The Bitcoin Standard – Saifedean Ammous - Read this. Seriously. 
-* Knut Svanholm and Kalle Rosenbaum: Bitcoin: Sovereignty Through Mathematics
-* Gigi - 21 Lessons: What I've Learned from Falling Down the Bitcoin Rabbit Hole
-* Adam Fergusson's "When Money Dies"
-* The Starfish and the Spider: The Unstoppable Power of Leaderless Organizations - Ori Brafman - Explains why at the end of the day bitcoin will survive any attack by centralized organizations.
-* The Theory of Money and Credit - Ludwig von Mises (get it for free here: https://mises.org/library/theory-money-and-credit - can be hard to digest for a non econ person)
-* Street Smarts: Adventures on the Road and in the Markets - Jim Rogers (not really bitcoin focused but teaches a lot about markets)
-And the bible about mastering your time preference:
-* The Snowball: Warren Buffett and the Business of Life
-This book truely changed my life and was pretty much my first stepping stone into the world of investment and financial freedom. Warren Buffett does not believe in Bitcoin but that does not change the fact that his advices regarding managing your time preference are priceless. Stack every Sat. Be humble. Don´t blow your money on bullshit. You do not understand how compound interest works? Try playing with the slider here: https://www.geogebra.org/m/rkhmmenb
-Slider at -2 means two percent inflation.
-* The Creature from Jekyll Island: A Second Look at the Federal Reserve by G. Edward Griffin - probably a bit far fetched with a true core and definetly VERY entertaining. Also helps you understanding FIATs a bit better. 
-* Currency Wars: The Making of the Next Global Crisis by James Rickards - Helps you understanding what is going on behind the curtains in the FED, ECB, and IMF and why all that matters to you. Bitcoin is not discussed in the Book but if you substitute Gold with Bitcoin you should be able to get the idea...
+And of course there are **Books** definitely worth reading/listening to: [Books for Bitcoiners](https://github.com/JuStAguY2/Bitcoin/wiki/Bitcoin-Books)
 
 And then there is one last thing, a **Video of Giacomo Zucco, which dismantles all the shitcoins** out there. I highly recommend you to watch it: 
 https://www.youtube.com/watch?v=NRH_HepKUZA
